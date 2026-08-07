@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>拾光軌跡 | 個人學習歷程網站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght=300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #F8F9FA;
+            color: #4A4A4A;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        .morandi-bg-primary { background-color: #A3B18A; }
+        .morandi-text-primary { color: #588157; }
+        
+        /* 滾動彈跳動畫 */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+        }
+
+        .sub-category-card {
+            transition: all 0.3s ease;
+        }
+        .sub-category-card:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="morandi-bg-primary text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="font-bold text-xl tracking-widest">拾光軌跡</div>
+            <div class="flex space-x-2 md:space-x-6 text-sm md:text-base">
+                <a href="#home" class="nav-link px-2 md:px-3 py-2 transition">首頁</a>
+                <a href="#science" class="nav-link px-2 md:px-3 py-2 transition">科學探究</a>
+                <a href="#logic" class="nav-link px-2 md:px-3 py-2 transition">邏輯數理</a>
+                <a href="#activities" class="nav-link px-2 md:px-3 py-2 transition">多元活動探索</a>
+                <a href="#self-learning" class="nav-link px-2 md:px-3 py-2 transition">自主學習</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="max-w-4xl mx-auto py-12 md:py-16 px-4 reveal">
+        <div class="bg-white rounded-3xl p-8 md:p-12 shadow-sm flex flex-col md:flex-row items-center gap-10">
+            <div class="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#DDE5B6] flex-shrink-0 shadow-inner">
+                <img src="file:///C:/Users/cindy/OneDrive/%E5%9C%96%E7%89%87/Camera%20Roll/%E8%87%AA%E4%B8%BB%E5%AD%B8%E7%BF%92%20%E9%A0%AD%E5%83%8F.jpg" alt="杜學沛的大頭貼" class="w-full h-full object-cover object-[center_20%]">
+            </div>
+            <div>
+                <h1 class="text-3xl md:text-4xl font-bold morandi-text-primary">杜學沛</h1>
+                <p class="text-sm font-semibold tracking-wider text-gray-400 mb-4 uppercase">TU HSUEH PEI</p>
+                <p class="text-lg leading-relaxed text-gray-600 mb-6">
+                    目前就讀高二，這是一個紀錄我如何從「被動學習」轉向「主動探究」的數位空間。我不僅關注學科分數，更在乎解決問題的過程與跨領域的連結。
+                </p>
+                
+                <div class="space-y-3">
+                    <div>
+                        <span class="text-xs font-bold text-gray-500 block mb-1.5 tracking-wider">能力特質 · STRENGTHS</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-[#DDE5B6] text-[#588157] rounded-full text-xs font-medium">細心</span>
+                            <span class="px-3 py-1 bg-[#DDE5B6] text-[#588157] rounded-full text-xs font-medium">考慮周到</span>
+                            <span class="px-3 py-1 bg-[#DDE5B6] text-[#588157] rounded-full text-xs font-medium">樂於助人</span>
+                            <span class="px-3 py-1 bg-[#DDE5B6] text-[#588157] rounded-full text-xs font-medium">善於觀察</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold text-gray-500 block mb-1.5 tracking-wider">興趣 · INTERESTS</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-medium">🏀 籃球</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-medium">🏐 排球</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-medium">🎸 彈吉他</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-medium">📚 閱讀</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto pb-20 px-4">
+        <h2 class="text-2xl font-bold text-center mb-12 text-[#3C6E71] reveal">核心能力與成果展示</h2>
+        
+        <div class="flex flex-col gap-8">
+            
+            <div id="science" class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-[#81A1C1] reveal">
+                <div class="flex items-center mb-4">
+                    <span class="text-2xl mr-3">🔬</span>
+                    <h3 class="text-xl font-bold text-[#5E81AC]">科學探究與實作</h3>
+                </div>
+                <p class="text-gray-500 mb-6 text-sm">整合物化生實驗，展現觀察、假設與驗證的循環。</p>
+                
+                <ul class="space-y-3 mb-6">
+                    <li class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://img.icons8.com/fluency/48/physics.png" class="w-6 h-6 object-contain" alt="icon">
+                            <span class="font-medium text-gray-700">物理/化學/生物：探究與實作報告</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="border-t border-gray-100 pt-4 space-y-3">
+                    <h4 class="text-xs font-bold tracking-widest text-[#5E81AC] mb-1">▼ 探究報告成果細項</h4>
+                    
+                    <a href="https://canva.link/4usp4zx47wh1p5o" target="_blank" class="sub-category-card flex items-center space-x-3 p-3 bg-gray-50 hover:bg-blue-50 border border-gray-100 hover:border-blue-200 rounded-xl text-xs transition shadow-sm">
+                        <img src="https://img.icons8.com/fluency/48/test-tube.png" class="w-5 h-5" alt="icon">
+                        <div class="flex-1">
+                            <span class="text-gray-800 font-bold block">高一 物理探究與實作成果</span>
+                            <span class="text-blue-500 text-[10px]">點擊在新分頁開啟 Canva 成果 →</span>
+                        </div>
+                    </a>
+
+                    <a href="https://canva.link/h4cxymplig69a58" target="_blank" class="sub-category-card flex items-center space-x-3 p-3 bg-gray-50 hover:bg-blue-50 border border-gray-100 hover:border-blue-200 rounded-xl text-xs transition shadow-sm">
+                        <img src="https://img.icons8.com/fluency/48/microscope.png" class="w-5 h-5" alt="icon">
+                        <div class="flex-1">
+                            <span class="text-gray-800 font-bold block">高二 生物探究與實作成果</span>
+                            <span class="text-blue-500 text-[10px]">點擊在新分頁開啟 Canva 成果 →</span>
+                        </div>
+                    </a>
+
+                    <a href="https://canva.link/u2ntxibh877l3h8" target="_blank" class="sub-category-card flex items-center space-x-3 p-3 bg-gray-50 hover:bg-blue-50 border border-gray-100 hover:border-blue-200 rounded-xl text-xs transition shadow-sm">
+                        <img src="https://img.icons8.com/fluency/48/test-tube.png" class="w-5 h-5" alt="icon">
+                        <div class="flex-1">
+                            <span class="text-gray-800 font-bold block">高二 化學探究與實作成果</span>
+                            <span class="text-blue-500 text-[10px]">點擊在新分頁開啟 Canva 成果 →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div id="logic" class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-[#8FBCBB] reveal">
+                <div class="flex items-center mb-4">
+                    <span class="text-2xl mr-3">🧮</span>
+                    <h3 class="text-xl font-bold text-[#3B7E7C]">邏輯思考與數理</h3>
+                </div>
+                <p class="text-gray-500 mb-6 text-sm">運用數學邏輯與運算思維，解決複雜的抽象問題。</p>
+                <ul class="space-y-3">
+                    <li class="flex justify-between items-center p-3.5 bg-gray-50 rounded-lg hover:shadow-inner transition cursor-pointer">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://img.icons8.com/fluency/48/math.png" class="w-6 h-6 object-contain" alt="icon">
+                            <span class="font-medium text-gray-700">數學：IMC 國際數學競賽心得</span>
+                        </div>
+                        <span class="text-xs text-teal-500">詳情 →</span>
+                    </li>
+                    <li class="flex justify-between items-center p-3.5 bg-gray-50 rounded-lg hover:shadow-inner transition cursor-pointer">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://img.icons8.com/fluency/48/source-code.png" class="w-6 h-6 object-contain" alt="icon">
+                            <span class="font-medium text-gray-700">選修：電腦概論與運算思維筆記</span>
+                        </div>
+                        <span class="text-xs text-teal-500">詳情 →</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div id="activities" class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-[#BF616A] reveal">
+                <div class="flex items-center mb-4">
+                    <span class="text-2xl mr-3">🎭</span>
+                    <h3 class="text-xl font-bold text-[#A0525A]">多元活動探索</h3>
+                </div>
+                <p class="text-gray-500 mb-4 text-sm">透過跨領域活動與藝術，培養同理心與團隊合作力。</p>
+                <ul class="space-y-3 mb-6">
+                    <li class="flex justify-between items-center p-3.5 bg-gray-50 rounded-lg hover:shadow-inner transition cursor-pointer">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://img.icons8.com/fluency/48/scroll.png" class="w-6 h-6 object-contain" alt="icon">
+                            <span class="font-medium text-gray-700">語文/社會：國文作文與地理繪製</span>
+                        </div>
+                        <span class="text-xs text-red-400">詳情 →</span>
+                    </li>
+                </ul>
+
+                <div class="border-t border-gray-100 pt-4 space-y-4">
+                    <h4 class="text-xs font-bold tracking-widest text-[#A0525A] mb-2">▼ 多元表現成果總覽</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <div class="sub-category-card bg-gray-50 p-3 rounded-xl border border-gray-100">
+                            <span class="text-sm font-bold text-gray-800 block mb-2">👥 幹部經歷</span>
+                            <a href="#" class="flex items-center space-x-2 p-2 bg-white rounded-lg text-xs hover:bg-gray-100 transition shadow-sm">
+                                <img src="https://img.icons8.com/fluency/48/conference-call.png" class="w-4 h-4" alt="icon">
+                                <span class="text-gray-600 font-medium">113學年 班級服務成果檔</span>
+                            </a>
+                        </div>
+
+                        <div class="sub-category-card bg-gray-50 p-3 rounded-xl border border-gray-100">
+                            <span class="text-sm font-bold text-gray-800 block mb-2">🏆 競賽參與紀錄</span>
+                            <a href="#" class="flex items-center space-x-2 p-2 bg-white rounded-lg text-xs hover:bg-gray-100 transition shadow-sm">
+                                <img src="https://img.icons8.com/fluency/48/trophy.png" class="w-4 h-4" alt="icon">
+                                <span class="text-gray-600 font-medium">IMC 競賽參賽證書與心得</span>
+                            </a>
+                        </div>
+
+                        <div class="sub-category-card bg-gray-50 p-3 rounded-xl border border-gray-100">
+                            <span class="text-sm font-bold text-gray-800 block mb-2">🌟 其他多元表現</span>
+                            <a href="https://canva.link/q01aad1i5xs7kz8" target="_blank" class="flex items-center space-x-2 p-2 bg-white rounded-lg text-xs hover:bg-amber-50 transition border border-amber-100 shadow-sm">
+                                <img src="https://img.icons8.com/fluency/48/star.png" class="w-4 h-4" alt="icon">
+                                <span class="text-amber-800 font-bold">星路壢程天文營 (Canva)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="self-learning" class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-[#A3B18A] reveal">
+                <div class="flex items-center mb-4">
+                    <span class="text-2xl mr-3">💡</span>
+                    <h3 class="text-xl font-bold text-[#588157]">自主學習專區</h3>
+                </div>
+                <p class="text-gray-500 mb-6 text-sm">課表之外的熱情，是我最具主動性的證明。</p>
+                <ul class="space-y-3">
+                    <li class="flex justify-between items-center p-3.5 bg-gray-50 rounded-lg hover:shadow-inner transition cursor-pointer">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://img.icons8.com/fluency/48/paint-palette.png" class="w-6 h-6 object-contain" alt="icon">
+                            <span class="font-medium text-gray-700">專題：描出人生 - 貼圖設計與發行</span>
+                        </div>
+                        <span class="text-xs text-green-600">詳情 →</span>
+                    </li>
+                    <li class="flex justify-between items-center p-3.5 bg-gray-50 rounded-lg hover:shadow-inner transition cursor-pointer">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://img.icons8.com/fluency/48/web-design.png" class="w-6 h-6 object-contain" alt="icon">
+                            <span class="font-medium text-gray-700">實踐：網頁前端技術與個人品牌建立</span>
+                        </div>
+                        <span class="text-xs text-green-600">詳情 →</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="morandi-bg-primary text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-sm opacity-75">© 2026 杜學沛 | 拾光軌跡 學習成果發表</p>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
